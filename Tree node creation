@@ -1,0 +1,24 @@
+class Node{
+int key;
+Node left;
+Node right;
+
+int height;
+Node(int key){
+this.key=key;
+height=1;
+left=null;
+right=null;
+}
+}
+class Main {
+public static void main(String[] args){
+Node newnode=new Node(30);
+newnode.left=new Node(40);
+newnode.right=new Node(70);
+System.out.println(newnode.key);
+System.out.println(newnode.left);
+System.out.println(newnode.right);
+System.out.println(newnode.height);
+}
+}
